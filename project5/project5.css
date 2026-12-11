@@ -1,0 +1,21 @@
+body {
+    text-align: center;
+    padding-top: 100px;
+    font-family: Arial, sans-serif;
+    background: #172033;
+    color: white;
+}
+
+textarea {
+    width: 300px;
+    height: 120px;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-top: 20px;
+}
